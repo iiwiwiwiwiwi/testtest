@@ -1,0 +1,18 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+App_Data/
+.env
+
+# Build/test artifacts and local secrets
+TestResults/
+.coverage/
+*.pfx
+*.pem
+secrets.json
+appsettings.*.local.json
